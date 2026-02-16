@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clifford Vilegaño | Portfolio</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+:root{
+  --red:#ef4444;
+  --blue:#3b82f6;
+  --yellow:#facc15;
+  --dark:#020617;
+  --card:rgba(255,255,255,.06);
+}
+
+body{
+  background:linear-gradient(135deg,#020617,#0b1224,#020617);
+  color:#e5e7eb;
+  font-family:'Segoe UI',sans-serif;
+}
+
+/* NAVBAR */
+.navbar{
+  background:rgba(2,6,23,.9);
+  border-bottom:2px solid var(--yellow);
+}
+
+/* HERO */
+header{
+  padding:100px 20px;
+  text-align:center;
+}
+
+header h1{
+  font-size:60px;
+  font-weight:900;
+  background:linear-gradient(90deg,var(--red),var(--blue),var(--yellow));
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+header p{
+  color:#94a3b8;
+}
+
+/* SECTION TITLE */
+.section-title{
+  text-align:center;
+  margin-bottom:30px;
+  font-weight:700;
+  color:var(--blue);
+  text-shadow:0 0 10px rgba(59,130,246,.3);
+}
+
+/* CARD */
+.card{
+  background:var(--card);
+  backdrop-filter:blur(10px);
+  border:2px solid rgba(250,204,21,.3);
+  border-radius:20px;
+  box-shadow:0 0 25px rgba(250,204,21,.1);
+  transition:.3s ease;
+}
+
+.card:hover{
+  transform:translateY(-6px);
+  border-color:var(--yellow);
+  box-shadow:
+    0 0 25px rgba(239,68,68,.3),
+    0 0 35px rgba(59,130,246,.3);
+}
+
+.card *{
+  color:white;
+}
+
+/* SKILLS */
+.skill{
+  font-weight:700;
+  letter-spacing:1px;
+  border-left:6px solid var(--red);
+}
+
+/* PROJECT TITLE */
+.card h5{
+  color:var(--yellow);
+}
+
+/* CONTACT */
+.contact p{
+  display:flex;
+  gap:10px;
+  font-size:16px;
+}
+
+/* FOOTER */
+footer{
+  background:#020617;
+  border-top:2px solid var(--blue);
+  padding:20px;
+  text-align:center;
+  color:#94a3b8;
+}
+</style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+  <div class="container">
+    
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto gap-2">
+        <li class="nav-item"><a class="nav-link" href="#personal">Personal</a></li>
+        <li class="nav-item"><a class="nav-link" href="#objective">Objective</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header>
+  <h1>Clifford Vilegaño</h1>
+  <p>BS Information Technology • 3rd Year</p>
+</header>
+
+<div class="container my-5 pt-4">
+
+<section id="personal" class="mb-5">
+  <h3 class="section-title">Personal Information</h3>
+  <div class="card p-4 text-center mx-auto" style="max-width:500px;">
+    <p><strong>Name:</strong> Clifford Vilegaño</p>
+    <p><strong>Course:</strong> BS Information Technology</p>
+    <p><strong>Year Level:</strong> 3rd Year</p>
+  </div>
+</section>
+
+<section id="objective" class="mb-5">
+  <h3 class="section-title">Career Objective</h3>
+  <div class="card p-4 mx-auto" style="max-width:700px;">
+    <p>
+      A hardworking and motivated IT student seeking to expand my knowledge in
+      software development and system design while creating innovative and
+      user-friendly applications that provide practical solutions.
+    </p>
+  </div>
+</section>
+
+<section id="skills" class="mb-5">
+  <h3 class="section-title">Skills</h3>
+  <div class="row justify-content-center g-4">
+    <div class="col-md-3"><div class="card p-3 text-center skill" style="color:white;">HTML</div></div>
+    <div class="col-md-3"><div class="card p-3 text-center skill" style="color:white;">CSS</div></div>
+    <div class="col-md-3"><div class="card p-3 text-center skill" style="color:white;">C++</div></div>
+  </div>
+</section>
+
+<section id="projects" class="mb-5">
+  <h3 class="section-title">Projects</h3>
+  <div class="row g-4 justify-content-center">
+    <div class="col-md-6">
+      <div class="card p-4">
+        <h5>Personal Portfolio Website</h5>
+        <p>Responsive portfolio showcasing personal profile, skills, and projects.</p>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="card p-4">
+        <h5>Student Information Management System</h5>
+        <p>System designed to store, manage, and retrieve student records efficiently.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="mb-5">
+  <h3 class="section-title">Contact</h3>
+  <div class="card p-4 contact mx-auto" style="max-width:500px;">
+    <p>✉️ cvilegano@gmail.com</p>
+    <p>📱 0938 223 8969</p>
+    <p>📍 Atop-Atop, Bantayan, Cebu</p>
+  </div>
+</section>
+
+</div>
+
+<footer>
+  © 2026 Clifford Vilegaño • Portfolio
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
